@@ -1,0 +1,54 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library LIB uses 1 concatenated paths.
+NOTE: DATA work.Population_79838_MI_model3
+
+NOTE: Processing inline DATALINES (120 lines)
+
+NOTE: Read 100 rows from DATALINES.
+NOTE: Wrote work.Population_79838_MI_model3 (100 rows, 22 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA lib.Population_79838_MI_model3
+
+
+NOTE: Read 100 rows from work.Population_79838_MI_model3.
+NOTE: Wrote lib.Population_79838_MI_model3 (100 rows, 22 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PHREG data=lib.Population_79838_MI_model3
+
+NOTE: PROC PHREG spec written to: ./ods_output/phreg_basic.spec.json
+NOTE: PROC PHREG using Python wrapper
+NOTE: PROC PHREG using Python wrapper
+NOTE: PROC PHREG using Python wrapper
+NOTE: ODS OUTPUT: ParameterEstimates written to Model3
+NOTE: PROC SORT data=Model3
+
+NOTE: Read 54 rows from Model3.
+NOTE: Wrote Model3 (54 rows, 9 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC MIANALYZE Combining multiple imputation results
+
+NOTE: ODS OUTPUT: ParameterEstimates written to 'Model3a'.
+NOTE: DATA Cox_Model3_CKO_a1y_merge
+
+WARNING: The variable CLASSVAL0 in the DROP, KEEP, or RENAME list has never been referenced.
+
+NOTE: Read 18 rows from Model3a.
+NOTE: Wrote Cox_Model3_CKO_a1y_merge (18 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA Cox_Model3_CKO_a1y_merge_HR
+
+
+NOTE: Read 18 rows from Cox_Model3_CKO_a1y_merge.
+NOTE: Wrote Cox_Model3_CKO_a1y_merge_HR (18 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=Cox_Model3_CKO_a1y_merge_HR
+
+NOTE: PROC PRINT completed: 18 observations printed, 7 variables

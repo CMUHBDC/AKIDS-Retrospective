@@ -1,0 +1,618 @@
+
+------------------------------------------------------- _imp=1 -------------------------------------------------------
+               The PHREG Procedure                
+                Model Information                 
+
+Data Set            LIB.POPULATION_79838_MI_MODEL3
+Dependent Variable  Lossfollow_CKO_FT             
+Censoring Variable  CKO_a1y                       
+Censoring Value(s)  0                             
+Ties Handling       BRESLOW                       
+
+Number of Observations Read        40
+Number of Observations Used        40
+
+            Class Level Information            
+
+                               Design Variables
+Class                Value                     
+-------------------  --------  ----------------
+AKI_type_merge       1                        0
+                     2                        1
+gender               0                        0
+                     1                        1
+MI_Smoking           0                        0
+                     1                        1
+dm_define            0                        0
+                     1                        1
+htn_define           0                        0
+                     1                        1
+Chf                  0                        0
+                     1                        1
+Cvd                  0                        0
+                     1                        1
+Dementia             0                        0
+                     1                        1
+Renal                0                        0
+                     1                        1
+NSAID_b90d           0                        0
+                     1                        1
+Contrast_b90d        0                        0
+                     1                        1
+ACEI_ARBs_drug_b90d  0                        0
+                     1                        1
+Antimicrobial_b90d   0                        0
+                     1                        1
+Diuretics_b90d       0                        0
+                     1                        1
+
+Summary of the Number of Event and Censored Values
+
+   Total     Event  Censored  Percent Censored
+--------  --------  --------  ----------------
+      40        24        16             40.00
+
+             Convergence Status              
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+             Model Fit Statistics             
+
+Criterion  Without Covariates  With Covariates
+---------  ------------------  ---------------
+-2 LOG L              136.888          101.468
+AIC                   136.888          137.468
+SBC                   136.888          158.673
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio     35.4201        18      0.0084
+Wald                 21.4033        18      0.2596
+Score                30.4555        18      0.0332
+
+                                             Analysis of Maximum Likelihood Estimates                                              
+
+Parameter                            DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio  95% Lower CL  95% Upper CL
+-------------------  --------  --------  --------  --------------  ----------  ----------  ------------  ------------  ------------
+AKI_type_merge       2                1   2.70506         0.81998     10.8830      0.0010        14.955         2.998        74.604
+age                                   1  -0.05544         0.03404      2.6535      0.1033         0.946         0.885         1.011
+gender               1                1  -1.13072         0.92584      1.4916      0.2220         0.323         0.053         1.982
+MI_BMI                                1  -0.18676         0.08300      5.0629      0.0244         0.830         0.705         0.976
+MI_Smoking           1                1   0.63264         0.93628      0.4566      0.4992         1.883         0.300        11.796
+dm_define            1                1   0.76241         1.10093      0.4796      0.4886         2.143         0.248        18.545
+htn_define           1                1  -1.54468         1.29216      1.4291      0.2319         0.213         0.017         2.686
+Chf                  1                1   0.04279         0.96962      0.0019      0.9648         1.044         0.156         6.981
+Cvd                  1                1   1.16024         0.84675      1.8775      0.1706         3.191         0.607        16.774
+Dementia             1                1  -0.51783         1.12906      0.2104      0.6465         0.596         0.065         5.447
+Renal                1                1   1.04012         0.88249      1.3891      0.2385         2.830         0.502        15.955
+NSAID_b90d           1                1   0.84177         0.95960      0.7695      0.3804         2.320         0.354        15.219
+Contrast_b90d        1                1  -0.36799         0.65580      0.3149      0.5747         0.692         0.191         2.503
+ACEI_ARBs_drug_b90d  1                1   1.35911         0.84475      2.5885      0.1076         3.893         0.743        20.385
+Antimicrobial_b90d   1                1  -0.82641         0.83177      0.9871      0.3204         0.438         0.086         2.234
+Diuretics_b90d       1                1  -0.76598         0.94743      0.6537      0.4188         0.465         0.073         2.977
+MI_Hb_b1y                             1   0.14232         0.18601      0.5854      0.4442         1.153         0.801         1.660
+min_SCr                               1   0.89144         0.50058      3.1712      0.0749         2.439         0.914         6.505
+
+
+------------------------------------------------------- _imp=2 -------------------------------------------------------
+               The PHREG Procedure                
+                Model Information                 
+
+Data Set            LIB.POPULATION_79838_MI_MODEL3
+Dependent Variable  Lossfollow_CKO_FT             
+Censoring Variable  CKO_a1y                       
+Censoring Value(s)  0                             
+Ties Handling       BRESLOW                       
+
+Number of Observations Read        40
+Number of Observations Used        40
+
+            Class Level Information            
+
+                               Design Variables
+Class                Value                     
+-------------------  --------  ----------------
+AKI_type_merge       1                        0
+                     2                        1
+gender               0                        0
+                     1                        1
+MI_Smoking           0                        0
+                     1                        1
+dm_define            0                        0
+                     1                        1
+htn_define           0                        0
+                     1                        1
+Chf                  0                        0
+                     1                        1
+Cvd                  0                        0
+                     1                        1
+Dementia             0                        0
+                     1                        1
+Renal                0                        0
+                     1                        1
+NSAID_b90d           0                        0
+                     1                        1
+Contrast_b90d        0                        0
+                     1                        1
+ACEI_ARBs_drug_b90d  0                        0
+                     1                        1
+Antimicrobial_b90d   0                        0
+                     1                        1
+Diuretics_b90d       0                        0
+                     1                        1
+
+Summary of the Number of Event and Censored Values
+
+   Total     Event  Censored  Percent Censored
+--------  --------  --------  ----------------
+      40        24        16             40.00
+
+             Convergence Status              
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+             Model Fit Statistics             
+
+Criterion  Without Covariates  With Covariates
+---------  ------------------  ---------------
+-2 LOG L              138.581           97.829
+AIC                   138.581          133.829
+SBC                   138.581          155.034
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio     40.7521        18      0.0016
+Wald                 21.1235        18      0.2732
+Score                40.0870        18      0.0020
+
+                                             Analysis of Maximum Likelihood Estimates                                              
+
+Parameter                            DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio  95% Lower CL  95% Upper CL
+-------------------  --------  --------  --------  --------------  ----------  ----------  ------------  ------------  ------------
+AKI_type_merge       2                1   4.42682         1.29464     11.6919      0.0006        83.665         6.615      1058.150
+age                                   1  -0.00133         0.02402      0.0031      0.9558         0.999         0.953         1.047
+gender               1                1  -0.26291         0.73605      0.1276      0.7209         0.769         0.182         3.253
+MI_BMI                                1  -0.09829         0.09717      1.0232      0.3118         0.906         0.749         1.097
+MI_Smoking           1                1   1.16057         0.93437      1.5428      0.2142         3.192         0.511        19.923
+dm_define            1                1   0.54033         1.18471      0.2080      0.6483         1.717         0.168        17.502
+htn_define           1                1  -1.28007         0.87134      2.1582      0.1418         0.278         0.050         1.534
+Chf                  1                1   1.88935         0.86579      4.7621      0.0291         6.615         1.212        36.099
+Cvd                  1                1  -0.29679         1.19811      0.0614      0.8044         0.743         0.071         7.779
+Dementia             1                1   2.54240         1.09456      5.3952      0.0202        12.710         1.488       108.603
+Renal                1                1  -0.89187         0.66320      1.8085      0.1787         0.410         0.112         1.504
+NSAID_b90d           1                1  -0.24201         1.28223      0.0356      0.8503         0.785         0.064         9.690
+Contrast_b90d        1                1   1.53573         0.99880      2.3641      0.1242         4.645         0.656        32.896
+ACEI_ARBs_drug_b90d  1                1   0.37119         0.65319      0.3229      0.5698         1.449         0.403         5.214
+Antimicrobial_b90d   1                1  -0.97364         0.87857      1.2281      0.2678         0.378         0.068         2.113
+Diuretics_b90d       1                1  -1.20195         0.93868      1.6396      0.2004         0.301         0.048         1.892
+MI_Hb_b1y                             1  -0.69066         0.40093      2.9675      0.0850         0.501         0.228         1.100
+min_SCr                               1   0.82742         0.61220      1.8267      0.1765         2.287         0.689         7.594
+
+
+------------------------------------------------------- _imp=3 -------------------------------------------------------
+               The PHREG Procedure                
+                Model Information                 
+
+Data Set            LIB.POPULATION_79838_MI_MODEL3
+Dependent Variable  Lossfollow_CKO_FT             
+Censoring Variable  CKO_a1y                       
+Censoring Value(s)  0                             
+Ties Handling       BRESLOW                       
+
+Number of Observations Read        20
+Number of Observations Used        20
+
+            Class Level Information            
+
+                               Design Variables
+Class                Value                     
+-------------------  --------  ----------------
+AKI_type_merge       1                        0
+                     2                        1
+gender               0                        0
+                     1                        1
+MI_Smoking           0                        0
+                     1                        1
+dm_define            0                        0
+                     1                        1
+htn_define           0                        0
+                     1                        1
+Chf                  0                        0
+                     1                        1
+Cvd                  0                        0
+                     1                        1
+Dementia             0                        0
+                     1                        1
+Renal                0                        0
+                     1                        1
+NSAID_b90d           0                        0
+                     1                        1
+Contrast_b90d        0                        0
+                     1                        1
+ACEI_ARBs_drug_b90d  0                        0
+                     1                        1
+Antimicrobial_b90d   0                        0
+                     1                        1
+Diuretics_b90d       0                        0
+                     1                        1
+
+Summary of the Number of Event and Censored Values
+
+   Total     Event  Censored  Percent Censored
+--------  --------  --------  ----------------
+      20        12         8             40.00
+
+             Convergence Status              
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+             Model Fit Statistics             
+
+Criterion  Without Covariates  With Covariates
+---------  ------------------  ---------------
+-2 LOG L               57.855           46.312
+AIC                    57.855           82.312
+SBC                    57.855           91.040
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio     11.5438        18      0.8699
+Wald                  1.3021        18      1.0000
+Score                49.1690        18      0.0001
+
+                                             Analysis of Maximum Likelihood Estimates                                              
+
+Parameter                            DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio  95% Lower CL  95% Upper CL
+-------------------  --------  --------  --------  --------------  ----------  ----------  ------------  ------------  ------------
+AKI_type_merge       2                1   1.38098         2.41676      0.3265      0.5677         3.979         0.035       453.839
+age                                   1   0.03724         0.07109      0.2744      0.6004         1.038         0.903         1.193
+gender               1                1  -1.42505         2.47205      0.3323      0.5643         0.240         0.002        30.572
+MI_BMI                                1   0.07200         0.17907      0.1617      0.6876         1.075         0.757         1.526
+MI_Smoking           1                1  -1.28168         2.79703      0.2100      0.6468         0.278         0.001        66.713
+dm_define            1                1   0.19124         1.96544      0.0095      0.9225         1.211         0.026        57.022
+htn_define           1                1   0.25904         1.77611      0.0213      0.8840         1.296         0.040        42.104
+Chf                  1                1  -2.13066         4.31712      0.2436      0.6216         0.119         0.000       561.565
+Cvd                  1                1   0.91858         1.38346      0.4409      0.5067         2.506         0.166        37.717
+Dementia             1                1   1.02311         2.09935      0.2375      0.6260         2.782         0.045       170.333
+Renal                1                1   2.05851         3.95158      0.2714      0.6024         7.834         0.003     18096.527
+NSAID_b90d           1                1  -1.16146         2.05649      0.3190      0.5722         0.313         0.006        17.623
+Contrast_b90d        1                1   0.52559         1.77929      0.0873      0.7677         1.691         0.052        55.309
+ACEI_ARBs_drug_b90d  1                1  -2.17661         4.45535      0.2387      0.6252         0.113         0.000       703.248
+Antimicrobial_b90d   1                1   2.33040         3.87936      0.3609      0.5480        10.282         0.005     20615.932
+Diuretics_b90d       1                1  -0.43683         1.81608      0.0579      0.8099         0.646         0.018        22.706
+MI_Hb_b1y                             1   0.60213         0.87343      0.4753      0.4906         1.826         0.330        10.115
+min_SCr                               1  -0.76268         1.82097      0.1754      0.6753         0.466         0.013        16.550
+
+
+    parameter=ACEI_ARBs_drug_b90d ClassVal0=1
+
+                            The MIANALYZE Procedure
+
+                     Multiple Imputation Parameter Estimates
+
+Parameter                Estimate    Std Error 95% CI Lower 95% CI Upper         DF    t Value   Pr > |t|
+-------------------- ------------ ------------ ------------ ------------ ---------- ---------- ----------
+ESTIMATE                -0.148770     3.381455    -7.438368     7.140828      13.28      -0.04     0.9656
+
+                     Multiple Imputation Variance Information
+
+Parameter                 Between       Within        Total         DF Rel Increase Frac Missing    Rel Effic
+-------------------- ------------ ------------ ------------ ---------- ------------ ------------ ------------
+ESTIMATE                 3.328088     6.996789    11.434240      13.28     0.634212     0.388084     0.885456
+
+
+    parameter=AGE ClassVal0=
+
+                            The MIANALYZE Procedure
+
+                     Multiple Imputation Parameter Estimates
+
+Parameter                Estimate    Std Error 95% CI Lower 95% CI Upper         DF    t Value   Pr > |t|
+-------------------- ------------ ------------ ------------ ------------ ---------- ---------- ----------
+ESTIMATE                -0.006511     0.071786    -0.179795     0.166773       6.36      -0.09     0.9305
+
+                     Multiple Imputation Variance Information
+
+Parameter                 Between       Within        Total         DF Rel Increase Frac Missing    Rel Effic
+-------------------- ------------ ------------ ------------ ---------- ------------ ------------ ------------
+ESTIMATE                 0.002168     0.002263     0.005153       6.36     1.277204     0.560865     0.842492
+
+
+    parameter=AKI_type_merge ClassVal0=2
+
+                            The MIANALYZE Procedure
+
+                     Multiple Imputation Parameter Estimates
+
+Parameter                Estimate    Std Error 95% CI Lower 95% CI Upper         DF    t Value   Pr > |t|
+-------------------- ------------ ------------ ------------ ------------ ---------- ---------- ----------
+ESTIMATE                 2.837622     2.416542    -2.868092     8.543336       7.05       1.17     0.2784
+
+                     Multiple Imputation Variance Information
+
+Parameter                 Between       Within        Total         DF Rel Increase Frac Missing    Rel Effic
+-------------------- ------------ ------------ ------------ ---------- ------------ ------------ ------------
+ESTIMATE                 2.332462     2.729728     5.839677       7.05     1.139289     0.532555     0.849244
+
+
+    parameter=Antimicrobial_b90d ClassVal0=1
+
+                            The MIANALYZE Procedure
+
+                     Multiple Imputation Parameter Estimates
+
+Parameter                Estimate    Std Error 95% CI Lower 95% CI Upper         DF    t Value   Pr > |t|
+-------------------- ------------ ------------ ------------ ------------ ---------- ---------- ----------
+ESTIMATE                 0.176787     3.185858    -6.967569     7.321143       9.55       0.06     0.9569
+
+                     Multiple Imputation Variance Information
+
+Parameter                 Between       Within        Total         DF Rel Increase Frac Missing    Rel Effic
+-------------------- ------------ ------------ ------------ ---------- ------------ ------------ ------------
+ESTIMATE                 3.483971     5.504396    10.149690       9.55     0.843924     0.457678     0.867634
+
+
+    parameter=Chf ClassVal0=1
+
+                            The MIANALYZE Procedure
+
+                     Multiple Imputation Parameter Estimates
+
+Parameter                Estimate    Std Error 95% CI Lower 95% CI Upper         DF    t Value   Pr > |t|
+-------------------- ------------ ------------ ------------ ------------ ---------- ---------- ----------
+ESTIMATE                -0.066176     3.489189    -7.822923     7.690571      10.17      -0.02     0.9852
+
+                     Multiple Imputation Variance Information
+
+Parameter                 Between       Within        Total         DF Rel Increase Frac Missing    Rel Effic
+-------------------- ------------ ------------ ------------ ---------- ------------ ------------ ------------
+ESTIMATE                 4.049019     6.775744    12.174437      10.17     0.796767     0.443445     0.871221
+
+
+    parameter=Contrast_b90d ClassVal0=1
+
+                            The MIANALYZE Procedure
+
+                     Multiple Imputation Parameter Estimates
+
+Parameter                Estimate    Std Error 95% CI Lower 95% CI Upper         DF    t Value   Pr > |t|
+-------------------- ------------ ------------ ------------ ------------ ---------- ---------- ----------
+ESTIMATE                 0.564443     1.655519    -3.111245     4.240131      10.27       0.34     0.7400
+
+                     Multiple Imputation Variance Information
+
+Parameter                 Between       Within        Total         DF Rel Increase Frac Missing    Rel Effic
+-------------------- ------------ ------------ ------------ ---------- ------------ ------------ ------------
+ESTIMATE                 0.907169     1.531184     2.740743      10.27     0.789951     0.441325     0.871757
+
+
+    parameter=Cvd ClassVal0=1
+
+                            The MIANALYZE Procedure
+
+                     Multiple Imputation Parameter Estimates
+
+Parameter                Estimate    Std Error 95% CI Lower 95% CI Upper         DF    t Value   Pr > |t|
+-------------------- ------------ ------------ ------------ ------------ ---------- ---------- ----------
+ESTIMATE                 0.594011     1.472565    -2.559571     3.747593      14.23       0.40     0.6927
+
+                     Multiple Imputation Variance Information
+
+Parameter                 Between       Within        Total         DF Rel Increase Frac Missing    Rel Effic
+-------------------- ------------ ------------ ------------ ---------- ------------ ------------ ------------
+ESTIMATE                 0.609738     1.355463     2.168447      14.23     0.599783     0.374915     0.888911
+
+
+    parameter=Dementia ClassVal0=1
+
+                            The MIANALYZE Procedure
+
+                     Multiple Imputation Parameter Estimates
+
+Parameter                Estimate    Std Error 95% CI Lower 95% CI Upper         DF    t Value   Pr > |t|
+-------------------- ------------ ------------ ------------ ------------ ---------- ---------- ----------
+ESTIMATE                 1.015891     2.327034    -4.674031     6.705813       6.02       0.44     0.6777
+
+                     Multiple Imputation Variance Information
+
+Parameter                 Between       Within        Total         DF Rel Increase Frac Missing    Rel Effic
+-------------------- ------------ ------------ ------------ ---------- ------------ ------------ ------------
+ESTIMATE                 2.341293     2.293365     5.415089       6.02     1.361198     0.576486     0.838812
+
+
+    parameter=Diuretics_b90d ClassVal0=1
+
+                            The MIANALYZE Procedure
+
+                     Multiple Imputation Parameter Estimates
+
+Parameter                Estimate    Std Error 95% CI Lower 95% CI Upper         DF    t Value   Pr > |t|
+-------------------- ------------ ------------ ------------ ------------ ---------- ---------- ----------
+ESTIMATE                -0.801588     1.374296    -3.512899     1.909722     184.96      -0.58     0.5604
+
+                     Multiple Imputation Variance Information
+
+Parameter                 Between       Within        Total         DF Rel Increase Frac Missing    Rel Effic
+-------------------- ------------ ------------ ------------ ---------- ------------ ------------ ------------
+ESTIMATE                 0.147300     1.692289     1.888688     184.96     0.116056     0.103987     0.966499
+
+
+    parameter=MIN_SCR ClassVal0=
+
+                            The MIANALYZE Procedure
+
+                     Multiple Imputation Parameter Estimates
+
+Parameter                Estimate    Std Error 95% CI Lower 95% CI Upper         DF    t Value   Pr > |t|
+-------------------- ------------ ------------ ------------ ------------ ---------- ---------- ----------
+ESTIMATE                 0.318723     1.576254    -3.246606     3.884052       9.01       0.20     0.8443
+
+                     Multiple Imputation Variance Information
+
+Parameter                 Between       Within        Total         DF Rel Increase Frac Missing    Rel Effic
+-------------------- ------------ ------------ ------------ ---------- ------------ ------------ ------------
+ESTIMATE                 0.878103     1.313772     2.484576       9.01     0.891177     0.471229     0.864247
+
+
+    parameter=MI_BMI ClassVal0=
+
+                            The MIANALYZE Procedure
+
+                     Multiple Imputation Parameter Estimates
+
+Parameter                Estimate    Std Error 95% CI Lower 95% CI Upper         DF    t Value   Pr > |t|
+-------------------- ------------ ------------ ------------ ------------ ---------- ---------- ----------
+ESTIMATE                -0.071016     0.197975    -0.560018     0.417985       5.78      -0.36     0.7326
+
+                     Multiple Imputation Variance Information
+
+Parameter                 Between       Within        Total         DF Rel Increase Frac Missing    Rel Effic
+-------------------- ------------ ------------ ------------ ---------- ------------ ------------ ------------
+ESTIMATE                 0.017296     0.016132     0.039194       5.78     1.429544     0.588400     0.836027
+
+
+    parameter=MI_HB_B1Y ClassVal0=
+
+                            The MIANALYZE Procedure
+
+                     Multiple Imputation Parameter Estimates
+
+Parameter                Estimate    Std Error 95% CI Lower 95% CI Upper         DF    t Value   Pr > |t|
+-------------------- ------------ ------------ ------------ ------------ ---------- ---------- ----------
+ESTIMATE                 0.017931     0.944449    -2.432019     2.467882       4.85       0.02     0.9856
+
+                     Multiple Imputation Variance Information
+
+Parameter                 Between       Within        Total         DF Rel Increase Frac Missing    Rel Effic
+-------------------- ------------ ------------ ------------ ---------- ------------ ------------ ------------
+ESTIMATE                 0.429432     0.319409     0.891985       4.85     1.792611     0.641912     0.823743
+
+
+    parameter=MI_Smoking ClassVal0=1
+
+                            The MIANALYZE Procedure
+
+                     Multiple Imputation Parameter Estimates
+
+Parameter                Estimate    Std Error 95% CI Lower 95% CI Upper         DF    t Value   Pr > |t|
+-------------------- ------------ ------------ ------------ ------------ ---------- ---------- ----------
+ESTIMATE                 0.170511     2.322233    -4.889285     5.230307      12.00       0.07     0.9427
+
+                     Multiple Imputation Variance Information
+
+Parameter                 Between       Within        Total         DF Rel Increase Frac Missing    Rel Effic
+-------------------- ------------ ------------ ------------ ---------- ------------ ------------ ------------
+ESTIMATE                 1.651316     3.191012     5.392766      12.00     0.689986     0.408279     0.880210
+
+
+    parameter=NSAID_b90d ClassVal0=1
+
+                            The MIANALYZE Procedure
+
+                     Multiple Imputation Parameter Estimates
+
+Parameter                Estimate    Std Error 95% CI Lower 95% CI Upper         DF    t Value   Pr > |t|
+-------------------- ------------ ------------ ------------ ------------ ---------- ---------- ----------
+ESTIMATE                -0.187230     1.898774    -4.247467     3.873008      14.46      -0.10     0.9228
+
+                     Multiple Imputation Variance Information
+
+Parameter                 Between       Within        Total         DF Rel Increase Frac Missing    Rel Effic
+-------------------- ------------ ------------ ------------ ---------- ------------ ------------ ------------
+ESTIMATE                 1.005484     2.264699     3.605344      14.46     0.591975     0.371850     0.889719
+
+
+    parameter=Renal ClassVal0=1
+
+                            The MIANALYZE Procedure
+
+                     Multiple Imputation Parameter Estimates
+
+Parameter                Estimate    Std Error 95% CI Lower 95% CI Upper         DF    t Value   Pr > |t|
+-------------------- ------------ ------------ ------------ ------------ ---------- ---------- ----------
+ESTIMATE                 0.735588     2.933521    -5.467353     6.938528      16.52       0.25     0.8051
+
+                     Multiple Imputation Variance Information
+
+Parameter                 Between       Within        Total         DF Rel Increase Frac Missing    Rel Effic
+-------------------- ------------ ------------ ------------ ---------- ------------ ------------ ------------
+ESTIMATE                 2.245748     5.611213     8.605543      16.52     0.533633     0.347954     0.896070
+
+
+    parameter=dm_define ClassVal0=1
+
+                            The MIANALYZE Procedure
+
+                     Multiple Imputation Parameter Estimates
+
+Parameter                Estimate    Std Error 95% CI Lower 95% CI Upper         DF    t Value   Pr > |t|
+-------------------- ------------ ------------ ------------ ------------ ---------- ---------- ----------
+ESTIMATE                 0.497995     1.506667    -2.459261     3.455252     843.47       0.33     0.7411
+
+                     Multiple Imputation Variance Information
+
+Parameter                 Between       Within        Total         DF Rel Increase Frac Missing    Rel Effic
+-------------------- ------------ ------------ ------------ ---------- ------------ ------------ ------------
+ESTIMATE                 0.082904     2.159507     2.270046     843.47     0.051187     0.048694     0.984028
+
+
+    parameter=gender ClassVal0=1
+
+                            The MIANALYZE Procedure
+
+                     Multiple Imputation Parameter Estimates
+
+Parameter                Estimate    Std Error 95% CI Lower 95% CI Upper         DF    t Value   Pr > |t|
+-------------------- ------------ ------------ ------------ ------------ ---------- ---------- ----------
+ESTIMATE                -0.939561     1.729178    -4.383906     2.504783      75.48      -0.54     0.5885
+
+                     Multiple Imputation Variance Information
+
+Parameter                 Between       Within        Total         DF Rel Increase Frac Missing    Rel Effic
+-------------------- ------------ ------------ ------------ ---------- ------------ ------------ ------------
+ESTIMATE                 0.365050     2.503325     2.990058      75.48     0.194435     0.162784     0.948531
+
+
+    parameter=htn_define ClassVal0=1
+
+                            The MIANALYZE Procedure
+
+                     Multiple Imputation Parameter Estimates
+
+Parameter                Estimate    Std Error 95% CI Lower 95% CI Upper         DF    t Value   Pr > |t|
+-------------------- ------------ ------------ ------------ ------------ ---------- ---------- ----------
+ESTIMATE                -0.855235     1.768081    -4.700053     2.989583      12.21      -0.48     0.6371
+
+                     Multiple Imputation Variance Information
+
+Parameter                 Between       Within        Total         DF Rel Increase Frac Missing    Rel Effic
+-------------------- ------------ ------------ ------------ ---------- ------------ ------------ ------------
+ESTIMATE                 0.948719     1.861153     3.126111      12.21     0.679664     0.404643     0.881150
+
+
+Parameter  Log_HR_comb    HazardRatio     HRLowerCL        HRUpperCL  HR_pval_comb                 HR
+---------  -----------  -------------  ------------  ---------------  ------------  -----------------
+estimate      -0.14877   0.8617672986  0.0005882444  1262.4732843314      0.965563  0.9 (0-1262.5)
+estimate     -0.006511   0.9935101506  0.8354414594     1.1814860375      0.930521  1 (0.8-1.2)
+estimate      2.837622  17.0751126022  0.0568072114   5132.437646185      0.278421  17.1 (0.1-5132.4)
+estimate      0.176787   1.1933768768    0.00094194  1511.9311197789      0.956891  1.2 (0-1511.9)
+estimate     -0.066176   0.9359661198  0.0004004495   2187.623338595      0.985235  0.9 (0-2187.6)
+estimate      0.564443   1.7584680432  0.0445454617    69.4169448629      0.740017  1.8 (0-69.4)
+estimate      0.594011   1.8112387437  0.0773379113     42.418856833      0.692662  1.8 (0.1-42.4)
+estimate      1.015891   2.7618230858   0.009334566   817.1420928544      0.677658  2.8 (0-817.1)
+estimate     -0.801588    0.448615996  0.0298103688     6.7512117008      0.560421  0.4 (0-6.8)
+estimate      0.318723   1.3753702946  0.0389060311    48.6208280597      0.844252  1.4 (0-48.6)
+estimate     -0.071016   0.9314469889  0.5711987822     1.5188978908      0.732552  0.9 (0.6-1.5)
+estimate      0.017931   1.0180927256  0.0878592655    11.7974334078      0.985608  1 (0.1-11.8)
+estimate      0.170511   1.1859106969  0.0075268022   186.8501577143      0.942678  1.2 (0-186.9)
+estimate      -0.18723   0.8292529863   0.014300411    48.0868138887      0.922805  0.8 (0-48.1)
+estimate      0.735588   2.0867086165  0.0042223941  1031.2510955502      0.805098  2.1 (0-1031.3)
+estimate      0.497995   1.6454188963  0.0854981107    31.6662675763      0.741083  1.6 (0.1-31.7)
+estimate     -0.939561   0.3907993586    0.01247653    12.2409024018      0.588485  0.4 (0-12.2)
+estimate     -0.855235   0.4251832613  0.0090947951    19.8773918907      0.637149  0.4 (0-19.9)
