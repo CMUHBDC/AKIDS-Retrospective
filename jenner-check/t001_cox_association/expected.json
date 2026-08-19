@@ -1,0 +1,22 @@
+{
+  "_captured_at": "2026-08-19T13:30:00Z",
+  "_captured_run_id": "r_c5582481481f4bf083e3133595566f30",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: PROC PHREG data=lib.Population_79838_MI_model3",
+    "NOTE: PROC MIANALYZE Combining multiple imputation results",
+    "NOTE: PROC PRINT data=Cox_Model3_CKO_a1y_merge_HR",
+    "NOTE: PROC PRINT completed: 18 observations printed, 7 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": [
+      "The variable CLASSVAL0 in the DROP, KEEP, or RENAME list has never been referenced."
+    ]
+  }
+}

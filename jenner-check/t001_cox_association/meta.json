@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_cox_association",
+  "source_file": "AKIDS Retrospective study_Association analysis (MI).sas",
+  "source_blob_sha": "dc6c012022c232eec186d45e1a34f86c60c786a1",
+  "source_commit": "00a8be650a0f1682e633a52fa55a04f1ec889e55",
+  "notes": "Model 3 branch of the source repo's %Cox macro (PROC PHREG by _imp, PROC SORT, PROC MIANALYZE pooling, hazard-ratio derivation) reproduced unmodified. The source macro reads lib.Population_79838_MI_model3, an external institutional cohort not shipped in the repo; substituted with a 120-row, fully synthetic/fabricated multiply-imputed dataset (3 imputations x 40 fake patients) matching the same column shape (comorbidity flags, drug exposures, age/BMI/hemoglobin/creatinine, follow-up time and event indicator). No real patient data exists anywhere in the source repo or this bundle."
+}
